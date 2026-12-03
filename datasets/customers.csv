@@ -1,1 +1,6 @@
-
+customer_id,customer_name,city
+1,John Doe,Dallas
+2,Jane Smith,Chicago
+3,Mike Brown,New York
+4,Sarah Wilson,Austin
+5,David Lee,Seattle
