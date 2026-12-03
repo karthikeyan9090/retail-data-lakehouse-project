@@ -1,1 +1,4 @@
-
+store_id,store_name,location
+1,Dallas Store,Texas
+2,Chicago Store,Illinois
+3,NY Store,New York
